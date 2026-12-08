@@ -2,7 +2,7 @@
 
 [![Go Version](https://img.shields.io/github/go-mod/go-version/SteGG200/storage)](https://go.dev/)
 [![License](https://img.shields.io/github/license/SteGG200/storage)](./LICENSE)
-[![Test & Lint](https://img.shields.io/github/actions/workflow/status/SteGG200/storage/test.yml?branch=main)](https://github.com/SteGG200/storage/actions/workflows/test.yml)
+[![Test & Lint](https://img.shields.io/github/actions/workflow/status/SteGG200/storage/release.yml?branch=master)](https://github.com/SteGG200/storage/actions/workflows/test.yml)
 
 A local file management RESTful HTTP API server written in Go using `net/http` and `charlievieth/fastwalk`.
 
@@ -69,9 +69,9 @@ Start the server by passing the target storage directory:
 
 ### Flags & Environment Variables
 
-| Option | Env Var | Default | Description |
-| --- | --- | --- | --- |
-| `-p`, `--port` | `PORT` | `8080` | Port to listen on (`-p`/`--port` overrides `PORT`). |
+| Option         | Env Var | Default | Description                                         |
+| -------------- | ------- | ------- | --------------------------------------------------- |
+| `-p`, `--port` | `PORT`  | `8080`  | Port to listen on (`-p`/`--port` overrides `PORT`). |
 
 The server handles `SIGINT` and `SIGTERM` for graceful shutdown with a 15-second timeout.
 
@@ -89,11 +89,11 @@ All error responses return JSON in the form:
 
 ```json
 {
-  "name": "example.txt",
-  "path": "docs/example.txt",
-  "size": 1024,
-  "isDirectory": false,
-  "modifiedAt": "2026-01-01T00:00:00Z"
+	"name": "example.txt",
+	"path": "docs/example.txt",
+	"size": 1024,
+	"isDirectory": false,
+	"modifiedAt": "2026-01-01T00:00:00Z"
 }
 ```
 
