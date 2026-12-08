@@ -1,11 +1,17 @@
-name: Build & Deploy Docker Image
+name: Release Docker Image
 
 on:
   push:
     branches: [master]
     tags: ["v*.*.*", "v*"]
+    paths-ignore:
+      - "docs/**"
+      - "**.md"
   pull_request:
     branches: [master]
+    paths-ignore:
+      - "docs/**"
+      - "**.md"
 
 permissions:
   contents: read
